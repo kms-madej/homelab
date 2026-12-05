@@ -1,0 +1,110 @@
+# ===== Sekrety i dane uwierzytelniające =====
+.env
+.env.*
+!.env.example
+*.secret
+*.secrets
+secrets/
+secret.*
+*.key
+*.pem
+*.pfx
+*.p12
+*.crt
+*.csr
+id_rsa*
+id_ed25519*
+*.kdbx
+credentials*
+passwords*
+*.token
+
+# Ansible Vault, SOPS, age
+.vault_pass*
+vault_pass*
+*.vault
+**/group_vars/**/vault*
+**/host_vars/**/vault*
+keys.txt
+*.age
+.sops/
+
+# WireGuard / VPN
+*.conf.local
+wg*.conf
+*.ovpn
+*.wgkey
+
+# Prywatna konfiguracja (jeśli trzymasz ją obok publicznej)
+private/
+local/
+*.local
+*.local.*
+inventory/hosts.local*
+inventory/production*
+!inventory/*.example
+
+# ===== Lab AD: pliki z danymi =====
+# CSV z prawdziwymi użytkownikami; zostaw tylko przykłady (*.example.csv)
+users*.csv
+!users*.example.csv
+*.sam
+*.ntds
+*.dit
+
+# ===== Zrzuty ekranu i surowe materiały =====
+# Do repo trafiają tylko sprawdzone i zanonimizowane zrzuty z docs/img/
+screenshots-raw/
+raw/
+*.psd
+
+# ===== Obrazy, kopie zapasowe, duże pliki =====
+*.iso
+*.img
+*.qcow2
+*.raw
+*.vmdk
+*.vma
+*.vma.zst
+*.vma.lzo
+*.tar
+*.tar.gz
+*.tgz
+*.zst
+*.bak
+*.backup
+*.dump
+*.sql
+*.sql.gz
+
+# ===== Logi i przechwycone ruchy =====
+*.log
+*.pcap
+*.pcapng
+*.cap
+
+# ===== Terraform / IaC (jeśli się pojawi) =====
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+
+# ===== Ansible =====
+*.retry
+.ansible/
+
+# ===== Python / narzędzia =====
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ===== Edytory i system =====
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
