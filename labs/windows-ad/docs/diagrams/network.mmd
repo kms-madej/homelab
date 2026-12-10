@@ -1,0 +1,8 @@
+flowchart LR
+  inet((Internet)) --- home[Router domowy]
+  home --- owrt[OpenWRT w VM<br/>strefy: wan, lan, test]
+  subgraph px[Proxmox]
+    owrt --- br[Bridge z obsługą VLAN]
+    br --- dc[DC01<br/>192.0.2.2<br/>AD DS, DNS, DHCP, pliki]
+    br --- cl[WIN11-01<br/>192.0.2.150<br/>klient domenowy]
+  end

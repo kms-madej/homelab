@@ -1,0 +1,7 @@
+GivenName,Surname,SamAccountName,Department,Group
+Jan,Kowalski,jkowalski,IT,GG_IT
+Marek,Zielinski,mzielinski,IT,GG_IT
+Anna,Nowak,anowak,Ksiegowosc,GG_Ksiegowosc
+Ewa,Mazur,emazur,Ksiegowosc,GG_Ksiegowosc
+Piotr,Wisniewski,pwisniewski,Sprzedaz,GG_Sprzedaz
+Kasia,Lewandowska,klewandowska,Sprzedaz,GG_Sprzedaz

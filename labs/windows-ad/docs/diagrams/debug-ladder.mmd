@@ -1,0 +1,7 @@
+flowchart TD
+  a[1. Adres IP z DHCP, nie 169.254] --> b[2. Brama i DNS wskazuja na wlasciwe adresy]
+  b --> c[3. nslookup domeny i rekordow SRV]
+  c --> d[4. Czas zgodny z DC: w32tm]
+  d --> e[5. Kanal bezpieczny: Test-ComputerSecureChannel]
+  e --> f[6. GPO: gpresult /r]
+  f --> g[7. Uprawnienia: whoami /groups, icacls]
